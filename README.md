@@ -44,14 +44,11 @@ CTR = (Number of Clicks) / (Total Users)
 
 ### Results
 
-Example structure (replace with your actual numbers):
-
-- Group A CTR: X%
-- Group B CTR: Y%
-- Relative Lift: Z%
+- Group A CTR: 37.5%
+- Group B CTR: 30.8%
+- Lift: approx. +6.7 percentage points
 
 ### Key Insights
-
 
 - The treatment group showed improved engagement.
 - Even small increases in CTR can translate to significant revenue impact at scale.
@@ -71,7 +68,7 @@ Further testing with statistical significance analysis would help confirm the ro
 
 A two-proportion z-test was conducted to compare click-through rates between Ad A and Ad B.
 
-- Z-statistic: (your value)
+- Z-statistic: 2.8516241124423707
 - P-value: 0.0043
 - Significance level (α): 0.05
 
